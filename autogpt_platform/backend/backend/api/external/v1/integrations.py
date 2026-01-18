@@ -1,3 +1,4 @@
+# NOTE(issue #11678): Credential and OAuth management is robust in v1, but flows could be made easier to discover and use in v2.
 """
 External API endpoints for integrations and credentials.
 

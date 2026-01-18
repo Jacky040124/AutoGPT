@@ -1,3 +1,4 @@
+# NOTE(issue #11678): v1 endpoints are functional but not fully ergonomic or documented for external developers. Use this as a reference when designing v2.
 import logging
 import urllib.parse
 from collections import defaultdict

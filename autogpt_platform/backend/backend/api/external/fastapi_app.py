@@ -7,6 +7,7 @@ from .v1.routes import v1_router
 
 external_api = FastAPI(
     title="AutoGPT External API",
+    # TODO(issue #11678): When implementing v2, create a v2_router and include_router(v2_router, prefix='/v2') here. Use FastAPI's tags, summaries, and Pydantic models for self-documenting endpoints.
     description="External API for AutoGPT integrations",
     docs_url="/docs",
     version="1.0",

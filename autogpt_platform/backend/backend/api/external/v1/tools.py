@@ -1,3 +1,4 @@
+# NOTE(issue #11678): Tool endpoints are stateless and safe, but the workflow for external integration can be more streamlined in v2.
 """External API routes for chat tools - stateless HTTP endpoints.
 
 Note: These endpoints use ephemeral sessions that are not persisted to Redis.
